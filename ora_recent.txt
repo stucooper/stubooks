@@ -69,7 +69,7 @@ JavaScript: Definitive Guide 7e          2020 David Flanagan      ORA
 JavaScript Enlightenment                 2013 Lindley             ORA
 Just a Geek                                   Will Wheaton        ORA
 Kubernetes: Up and Running               2017 Hightower           ORA
-Lavarel: Up and Running                  2016 Matt Stauffer       ORA
+Laravel: Up and Running                  2016 Matt Stauffer       ORA
 Lean Analytics                                Croll/Yoskovitz     ORA
 Lean Customer Development                     Cindy Alvarez       ORA
 Lean Enterprise                               Humble/Molesky      ORA
