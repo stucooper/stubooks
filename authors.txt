@@ -21,7 +21,7 @@ Burnt out case,A                     Graham Greene         penguin
 Captain and the Enemy,The            Graham Greene         penguin
 Comedians,The                        Graham Greene         penguin
 Confidential Agent,The               Graham Greene         penguin
-End of the Affair,The                Graham Greene         penguin
+End of the Affair,The          R2026 Graham Greene         penguin
 Doctor Fischer of Geneva  balcony    Graham Greene         penguin
 England Made Me                      Graham Greene         penguin
 Heart of the Matter,The              Graham Greene         penguin
