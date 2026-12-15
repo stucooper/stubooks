@@ -90,7 +90,7 @@ Little Nugget,The              1913
 Little Warrior,The             1920 US == Jill the Reckless
 Leave it to Psmith             1923 own arp R2024 pengred
 Louder and Funnier             1932
-Luck of the Bodkins,The        1935
+Luck of the Bodkins,The        1935 own png
 Lord Emsworth and Others       1937
 Love Among the Chickens        1906 own hj R2024
 Man Upstairs,The               1915
