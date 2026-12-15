@@ -108,6 +108,7 @@ TCP/IP Illustrated Volume 1           Stevens                    1994 AWL
 TCP/IP Illustrated Volume 1 2e        Kevin R Fall/Stevens       2012 AWL
 TCP/IP Illustrated Volume 2           Stevens                    1995 AWL
 TCP/IP Illustrated Volume 3           Stevens                    1996 AWL
+TeX: The Program                      Knuth                           AWL
 TeXbook,The                           Knuth                           AWL
 Text processing in Python             Mertz                           AWL
 Troubleshooting Linux Firewalls       Michael Shinn                   AWL

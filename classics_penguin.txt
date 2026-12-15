@@ -10,6 +10,7 @@ Persuasion                          Austen             PengBlackClassics pcp
 Pride and Prejudice                 Austen             PengYellowClassics pcp
 Sense and Sensibility               Austen             PengBlackClassics pcp
 Plays Unpleasant                    G Bernard Shaw     PengClassics lost?
+Life of Samuel Johnson              James Boswell      PengBlackClassics
 Barber Seville/Marriage of Figaro   Beaumarchais       PengYellowClassics pcp
 Complete Poems                      William Blake      PengClassics lost?
 Don Juan                            Byron              PengYellowClassics pcp

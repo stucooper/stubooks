@@ -207,6 +207,7 @@ Empire Illustrated Edition                   Niall Ferguson    ALane hb cftbl
 English and their History                    Tombs             ALane hb
 Fateful Choices                              Kershaw no dustj  ALane hb pib
 Future Perfect                               Johnson           ALane hb
+George III                                   Andrew Roberts    ALane hb
 Great Degeneration,The                       Niall Ferguson    ALane hb
 Here Comes Trouble                           Michael Moore     ALane pp
 History of World  100 objects                Neil MacGregor    ALane hb
@@ -261,3 +262,5 @@ Thank you for Arguing                        Heinrichs         Penguin
 Unauthorized Version: Truth, Fiction Bible   Robin Lane Fox    Penguin
 War of the World,The                         Ferguson          Penguin
 You are not a gadget                         Jaron Lanier      vintage
+# Books ABOUT Penguin
+Penguin by Design A Cover Story 1935-2005    Phil Baines       Penguin pb os

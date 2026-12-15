@@ -76,6 +76,7 @@ Programming in Ansi C             lost?      Kumar/Agrawal        West
 Programming Challenges                  2003 Skiena/Revilla       Springer
 Programming in Lua 4e                   2016 Roberto lerusalimschy Lua.org
 Programming, Problem Solving Abstraction C   Alistair Moffat      Pearson
+PSTricks: Graphics Postscript Tex/LaTeX      Voss                 UIT Cambridge
 Python The Complete Reference                Martin C. Brown      McGrawHill
 Python Tricks The Book                  2017 Dan Bader            DanBader
 Rapid Development                            Steve McConnell      Microsoft
@@ -91,6 +92,7 @@ Successful Lisp                              Lamkins          mtb bookfix
 TCP/IP Explained                        1997 Philip Miller    brm digitalPress
 TCP/IP Protocol Suite                   2000 Forouzan             McGrawHill
 Theory of Computation                        Brookshear           BenjCummings
+Typesetting Mathematics w LaTeX              Voss                 UIT Cambridge
 Unix-Hater's Handbook                   1994 Garfinkel/Weise      IDG
 Understanding the Digital World 2e      2021 Brian Kernighan      Princeton
 UNIX System Security Tools              2000 Seth T Ross          McGrawHill
