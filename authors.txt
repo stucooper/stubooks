@@ -37,6 +37,7 @@ Stamboul Train                       Graham Greene         penguin
 Travels with My Aunt                 Graham Greene         penguin
 Russian Roulette: Life Graham Greene Richard Greene        abacus
 Alibi                                Joseph Kanon          sphere
+The Berlin Exchange                  Joseph Kanon          SimonSchuster
 Defectors                            Joseph Kanon          SimonSchuster
 The Good German                      Joseph Kanon          LittleBrown
 Istanbul Passage                     Joseph Kanon          SimonSchuster
