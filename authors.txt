@@ -1,7 +1,7 @@
 # Authors I have 3-10 books of, not enough for their own file
 Testaments                           Margaret Attwood      DontCare (CMC)
 Bombadiers                           Po Bronson            Penguin
-The First 20 million is the hardest  Po Bronson            SeckerWarburg
+First 20 million always the hardest  Po Bronson   R2026    SeckerWarburg
 Nudist on the Late Shift             Po Bronson            Vintage
 Top Dog                              Po Bronson/Merryman   ebury
 What should I do with my life?       Po Bronson            SeckerWarburg
